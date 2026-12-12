@@ -1,0 +1,9 @@
+Payslip for the month of October 2026
+Employer: Arogya Health Tech
+Employee Name: Arjun Mehta
+Employee ID: E5012
+Basic: Rs 33,000
+HRA: Rs 13,200
+Gross Salary: Rs 66,000
+Deductions (PF, TDS): Rs 8,000
+Net Pay: Rs 58,000

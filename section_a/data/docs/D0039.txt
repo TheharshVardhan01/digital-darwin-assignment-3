@@ -1,0 +1,9 @@
+Payslip for the month of October 2026
+Employer: Shakti Logistics Ltd
+Employee Name: Meera Joshi
+Employee ID: E9279
+Basic: Rs 23,000
+HRA: Rs 9,200
+Gross Salary: Rs 46,000
+Deductions (PF, TDS): Rs 6,000
+Net Pay: Rs 40,000

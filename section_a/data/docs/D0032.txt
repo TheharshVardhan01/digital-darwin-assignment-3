@@ -1,0 +1,8 @@
+Maharashtra State Electricity Distribution Co. Ltd.
+Electricity Bill
+Consumer No: 170023456781
+Consumer Name: Vijay Kumar Reddy
+Address: Flat 12, Shanti Apartments, Hyderabad 411001
+Bill Date: 20/11/2026
+Units consumed: 182
+Amount Due: Rs 1,240

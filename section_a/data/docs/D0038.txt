@@ -1,0 +1,8 @@
+Maharashtra State Electricity Distribution Co. Ltd.
+Electricity Bill
+Consumer No: 170023456781
+Consumer Name: Meera Joshi
+Address: Flat 12, Shanti Apartments, Pune 411001
+Bill Date: 12/11/2026
+Units consumed: 182
+Amount Due: Rs 1,240

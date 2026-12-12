@@ -1,0 +1,7 @@
+बैंक खाता विवरण / Bank Account Statement
+भारतीय सहकारी बैंक
+खाताधारक / Account Holder: Priya Sharma
+पता / Address: 45, गांधी नगर, Jaipur
+Account No: 50100234567812
+विवरण दिनांक / Statement Date: 05.11.2026
+शेष राशि / Closing Balance: Rs 84,210

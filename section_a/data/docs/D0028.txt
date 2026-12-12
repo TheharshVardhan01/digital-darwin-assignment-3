@@ -1,0 +1,9 @@
+Payslip for the month of October 2026
+Employer: Zentrix Labs Pvt Ltd
+Employee Name: Pooja Iyer
+Employee ID: E1488
+Basic: Rs 28,000
+HRA: Rs 11,200
+Gross Salary: Rs 56,000
+Deductions (PF, TDS): Rs 6,000
+Net Pay: Rs 50,000

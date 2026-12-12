@@ -1,0 +1,7 @@
+बैंक खाता विवरण / Bank Account Statement
+भारतीय सहकारी बैंक
+खाताधारक / Account Holder: Kavita Nair
+पता / Address: 45, गांधी नगर, Kochi
+Account No: 50100234567812
+विवरण दिनांक / Statement Date: 01.07.2026
+शेष राशि / Closing Balance: Rs 84,210

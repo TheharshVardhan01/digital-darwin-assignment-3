@@ -1,0 +1,10 @@
+Payslip for the month of October 2026
+Employer: Shakti Logistics Ltd
+Employee Name: Deepak Verma
+Employee ID: E3286
+Date of Birth: 05/02/1988
+Basic: Rs 27,500
+HRA: Rs 11,000
+Gross Salary: Rs 55,000
+Deductions (PF, TDS): Rs 7,000
+Net Pay: Rs 48,000

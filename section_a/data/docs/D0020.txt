@@ -1,0 +1,9 @@
+Payslip for the month of October 2026
+Employer: Zentrix Labs Pvt Ltd
+Employee Name: Neha Gupta
+Employee ID: E9935
+Basic: Rs 30,000
+HRA: Rs 12,000
+Gross Salary: Rs 60,000
+Deductions (PF, TDS): Rs 8,000
+Net Pay: Rs 52,000

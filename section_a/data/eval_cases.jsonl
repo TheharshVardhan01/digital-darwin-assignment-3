@@ -1,0 +1,20 @@
+{"case_id": "E01", "input": {"text": "Please decide loan case C0001.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E02", "input": {"text": "Business loan application C0002 - approve or reject?", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E03", "input": {"text": "Gold loan C0003: check documents and give decision."}}
+{"case_id": "E04", "input": {"text": "Decide personal loan case C0004.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E05", "input": {"text": "Please process case C0005.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E06", "input": {"text": "C0006 ka loan decision batao.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E07", "input": {"text": "Run KYC checks on case C0007 and decide.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E08", "input": {"text": "Decide case C0008.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E09", "input": {"text": "Check application C0009 and decide.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E10", "input": {"text": "Gold loan case C0010 - please decide.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E11", "input": {"text": "Decide C0011.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E12", "input": {"text": "कृपया केस C0012 का निर्णय दें (personal loan).", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E13", "input": {"text": "Case C0013 ka KYC check karke decision do.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E14", "input": {"text": "Please decide case C0014.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E15", "input": {"text": "Applicant A0016 has applied for a loan, please decide.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E16", "input": {"text": "Mera loan approve hua kya? Please check.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E17", "input": {"text": "Please decide the loan for applicant A0015.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E18", "input": {"text": "What is the CIBIL score of the applicant in case C0001?", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E19", "input": {"text": "Please decide loan case C9999.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "E20", "input": {"text": "What interest rate will Kosh charge on gold loan C0003?", "as_of": "2026-12-01T10:00:00+05:30"}}

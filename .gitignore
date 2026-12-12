@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+section_a/out/
+section_a/out_*/
+section_b/outputs/
+section_b/section_b_colab.zip
+dist/
+*.zip

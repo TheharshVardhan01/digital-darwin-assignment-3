@@ -1,0 +1,8 @@
+Maharashtra State Electricity Distribution Co. Ltd.
+Electricity Bill
+Consumer No: 170023456781
+Consumer Name: Pooja Iyer
+Address: Flat 12, Shanti Apartments, Chennai 411001
+Bill Date: 15/06/2026
+Units consumed: 182
+Amount Due: Rs 1,240

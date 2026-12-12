@@ -1,0 +1,9 @@
+Payslip for the month of October 2026
+Employer: Zentrix Labs Pvt Ltd
+Employee Name: Ravi Kumar
+Employee ID: E1409
+Basic: Rs 35,000
+HRA: Rs 14,000
+Gross Salary: Rs 70,000
+Deductions (PF, TDS): Rs 8,000
+Net Pay: Rs 62,000

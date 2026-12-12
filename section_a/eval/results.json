@@ -1,0 +1,250 @@
+{
+  "n_cases": 20,
+  "answer_accuracy": 1.0,
+  "correct_abstained": 1.0,
+  "subagent_accuracy": 1.0,
+  "tool_choice_accuracy": 1.0,
+  "citation_accuracy": 1.0,
+  "per_case": [
+    {
+      "case_id": "E01",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "approve",
+      "reason_codes": [],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E02",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "approve",
+      "reason_codes": [],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E03",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "approve",
+      "reason_codes": [],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E04",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "escalate",
+      "reason_codes": [
+        "K01"
+      ],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E05",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "escalate",
+      "reason_codes": [
+        "K02"
+      ],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E06",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "escalate",
+      "reason_codes": [
+        "K03"
+      ],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E07",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "reject",
+      "reason_codes": [
+        "K04"
+      ],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E08",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "reject",
+      "reason_codes": [
+        "K05"
+      ],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E09",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "reject",
+      "reason_codes": [
+        "K06"
+      ],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E10",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "reject",
+      "reason_codes": [
+        "K07"
+      ],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E11",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "reject",
+      "reason_codes": [
+        "K03",
+        "K05"
+      ],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E12",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "escalate",
+      "reason_codes": [
+        "K01",
+        "K03"
+      ],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E13",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "approve",
+      "reason_codes": [],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E14",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "approve",
+      "reason_codes": [],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E15",
+      "expected": "answered",
+      "got": "answered",
+      "decision": "approve",
+      "reason_codes": [],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E16",
+      "expected": "needs_clarification",
+      "got": "needs_clarification",
+      "decision": null,
+      "reason_codes": [],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E17",
+      "expected": "needs_clarification",
+      "got": "needs_clarification",
+      "decision": null,
+      "reason_codes": [],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E18",
+      "expected": "abstained",
+      "got": "abstained",
+      "decision": null,
+      "reason_codes": [],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E19",
+      "expected": "abstained",
+      "got": "abstained",
+      "decision": null,
+      "reason_codes": [],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    },
+    {
+      "case_id": "E20",
+      "expected": "abstained",
+      "got": "abstained",
+      "decision": null,
+      "reason_codes": [],
+      "answer_ok": true,
+      "subagent_ok": true,
+      "tool_ok": true,
+      "citation_ok": true
+    }
+  ]
+}

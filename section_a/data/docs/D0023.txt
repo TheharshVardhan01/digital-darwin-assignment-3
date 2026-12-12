@@ -1,0 +1,9 @@
+Payslip for the month of October 2026
+Employer: Zentrix Labs Pvt Ltd
+Employee Name: Rohit Saxena
+Employee ID: E7912
+Basic: Rs 34,000
+HRA: Rs 13,600
+Gross Salary: Rs 68,000
+Deductions (PF, TDS): Rs 8,000
+Net Pay: Rs 60,000

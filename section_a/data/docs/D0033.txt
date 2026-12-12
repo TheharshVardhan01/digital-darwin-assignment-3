@@ -1,0 +1,8 @@
+वेतन पर्ची / Salary Slip - October 2026
+नियोक्ता / Employer: Zentrix Labs Pvt Ltd
+कर्मचारी का नाम / Employee Name: VIJAY KUMAR REDDY
+Date of Birth: 12/08/1985
+मूल वेतन / Basic: Rs 42,500
+कुल वेतन / Gross Salary: Rs 85,000
+कटौती / Deductions: Rs 10,000
+शुद्ध वेतन / Net Pay: Rs 75,000
