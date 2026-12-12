@@ -1,0 +1,14 @@
+{
+  "n": 200,
+  "valid_json": 0.97,
+  "field_f1": 0.7853500231803432,
+  "exact_match": 0.165,
+  "field_accuracy": {
+    "role_category": 0.53,
+    "work_mode": 0.7,
+    "company": 0.875,
+    "location": 0.735,
+    "min_experience_years": 0.92,
+    "salary_lpa_max": 0.645
+  }
+}

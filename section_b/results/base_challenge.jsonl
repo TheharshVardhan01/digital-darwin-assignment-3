@@ -1,0 +1,30 @@
+{"id": "ch000", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Zeta Grid", "location": "Bangalore", "min_experience_years": 3, "salary_lpa_max": 24}}
+{"id": "ch001", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "Kalpa Systems", "location": "Gurgaon", "min_experience_years": null, "salary_lpa_max": 35000}}
+{"id": "ch002", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Glowveda", "location": "city", "min_experience_years": 2, "salary_lpa_max": 12}}
+{"id": "ch003", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Northstar Payments", "location": "Hyderabad", "min_experience_years": 7, "salary_lpa_max": 550000}}
+{"id": "ch004", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Two Wheeler Loans", "location": "Indore", "min_experience_years": 1, "salary_lpa_max": 22000}}
+{"id": "ch005", "output": {"role_category": "product", "work_mode": "remote", "company": "Arka Studio", "location": "Mumbai", "min_experience_years": 2, "salary_lpa_max": 6}}
+{"id": "ch006", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Mehta & Joshi Associates", "location": "Pune", "min_experience_years": 0, "salary_lpa_max": 9.5}}
+{"id": "ch007", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Trellis Health", "location": "Chennai", "min_experience_years": 1, "salary_lpa_max": null}}
+{"id": "ch008", "output": {"role_category": "product", "work_mode": "onsite", "company": "Dabba Logistics", "location": "Mumbai", "min_experience_years": 4, "salary_lpa_max": 45000}}
+{"id": "ch009", "output": {"role_category": "product", "work_mode": "remote", "company": "Paisa Setu Technologies", "location": "India", "min_experience_years": 8, "salary_lpa_max": 60}}
+{"id": "ch010", "output": {"role_category": "sales", "work_mode": "remote", "company": "Bolo Bhai", "location": "Kochi", "min_experience_years": null, "salary_lpa_max": 22}}
+{"id": "ch011", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Kavya Robotics", "location": "Coimbatore", "min_experience_years": 5, "salary_lpa_max": 20}}
+{"id": "ch012", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Khabar Now", "location": "Noida", "min_experience_years": 1, "salary_lpa_max": 40}}
+{"id": "ch013", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "UX Researcher", "location": "tier-2 cities", "min_experience_years": 3, "salary_lpa_max": 1500}}
+{"id": "ch014", "output": {"role_category": "sales", "work_mode": "remote", "company": "PeopleOrbit Inc.", "location": "Ahmedabad", "min_experience_years": 6, "salary_lpa_max": 16}}
+{"id": "ch015", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Fasal Labs", "location": "Bengaluru", "min_experience_years": 2, "salary_lpa_max": 22}}
+{"id": "ch016", "output": {"role_category": "product", "work_mode": "onsite", "company": "Narmada Polymers", "location": "Vadodara", "min_experience_years": 3, "salary_lpa_max": 7}}
+{"id": "ch017", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Saffron Bites", "location": "Jaipur", "min_experience_years": 2, "salary_lpa_max": 16}}
+{"id": "ch018", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Himalaya Springs", "location": "Kolkata", "min_experience_years": 4, "salary_lpa_max": 100000}}
+{"id": "ch019", "output": {"role_category": "product", "work_mode": "onsite", "company": "Prakriti Foods", "location": "Chandigarh", "min_experience_years": 2, "salary_lpa_max": 10}}
+{"id": "ch020", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Company Name", "location": "Surat", "min_experience_years": null, "salary_lpa_max": 8}}
+{"id": "ch021", "output": {"role_category": "product", "work_mode": "onsite", "company": "Lumen Edu", "location": "Gurugram", "min_experience_years": 0, "salary_lpa_max": 14}}
+{"id": "ch022", "output": {"role_category": "product", "work_mode": "onsite", "company": "Noor Jewels", "location": "Lucknow", "min_experience_years": 1, "salary_lpa_max": 3.6}}
+{"id": "ch023", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Rickshaw Labs", "location": "Bengaluru", "min_experience_years": 4, "salary_lpa_max": 45}}
+{"id": "ch024", "output": {"role_category": "product", "work_mode": "onsite", "company": "Utkal Steel", "location": "Bhubaneswar", "min_experience_years": 6, "salary_lpa_max": 10000}}
+{"id": "ch025", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Crunchy Desi Pvt Ltd.", "location": "Hyderabad", "min_experience_years": 9, "salary_lpa_max": 13}}
+{"id": "ch026", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Tandoor Tales", "location": "Delhi NCR", "min_experience_years": 5, "salary_lpa_max": 1200}}
+{"id": "ch027", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Pixel & Co", "location": "unknown", "min_experience_years": 3, "salary_lpa_max": 1800000}}
+{"id": "ch028", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Bhasha AI", "location": "Bengaluru", "min_experience_years": 2, "salary_lpa_max": 35}}
+{"id": "ch029", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "Vidya Kendra", "location": "Patna", "min_experience_years": null, "salary_lpa_max": 15000}}

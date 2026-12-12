@@ -11,6 +11,7 @@ location, min_experience_years, salary_lpa_max`, using `null` for anything not s
 | File | What |
 |---|---|
 | `make_data.py` | Synthetic data generator (seed 7) → `data/train.jsonl` (1500), `val.jsonl` (200), `test.jsonl` (200) |
+| `make_challenge.py` | 30 hand-written posts in new phrasings → `data/challenge.jsonl` (see Results) |
 | `check_data.py` | Automatic label checks on all 1900 rows, and exports `data/review_100.csv` for the hand check |
 | `common.py` | Prompt, JSON parsing and metrics, shared by training, evaluation and prediction |
 | `train.py` | LoRA training with fp16 and loss only on answer tokens; saves `loss_curve.png` |
@@ -53,6 +54,7 @@ greedy decoding and at most 120 new tokens, on the same 200 test rows:
 python predict.py --model-dir Qwen/Qwen3-0.6B --input data/test.jsonl --output results/base_preds.jsonl --gold-metrics results/base_metrics.json
 python train.py   --model Qwen/Qwen3-0.6B --data data --out outputs/lora --epochs 2
 python predict.py --model-dir outputs/lora    --input data/test.jsonl --output results/ft_preds.jsonl   --gold-metrics results/ft_metrics.json
+# the same two predict commands with --input data/challenge.jsonl give results/*_challenge*.json(l)
 # straight from Hugging Face (the adapter is loaded and merged on top of the base model automatically):
 python predict.py --model-dir HF_USERNAME/qwen3-0.6b-jobpost-json-lora --input data/test.jsonl --output results/hub_preds.jsonl --gold-metrics results/hub_metrics.json
 ```
@@ -63,17 +65,53 @@ Metrics (`common.score`):
   and spaces, numbers by value.
 - **Exact match:** all 6 fields correct, including the nulls.
 
-## Results (test set, 200 rows)
-| Model | Valid JSON | Field F1 | Exact match |
-|---|---|---|---|
-| Qwen3-0.6B base (no fine-tuning) | TBD | TBD | TBD |
-| Qwen3-0.6B + LoRA (ours) | TBD | TBD | TBD |
-| Same adapter loaded from Hugging Face | TBD | TBD | TBD |
+## Results
+I trained on the Colab T4 twice with the same seed, and both runs gave identical test-set numbers. The files in
+`results/` are from the second run.
 
-Loss curve: `results/loss_curve.png`.
+| Model | Data | Valid JSON | Field F1 | Exact match |
+|---|---|---|---|---|
+| Qwen3-0.6B base (no fine-tuning) | test set, 200 rows (in-distribution) | 0.970 | 0.785 | 0.165 |
+| Qwen3-0.6B + LoRA (ours) | test set, 200 rows (in-distribution) | **1.000** | **1.000** | **1.000** |
+| Qwen3-0.6B base (no fine-tuning) | challenge set, 30 hand-written rows | 1.000 | 0.727 | 0.133 |
+| Qwen3-0.6B + LoRA (ours) | challenge set, 30 hand-written rows | 1.000 | **0.874** | **0.500** |
 
-## 5 examples where the model was wrong
-TBD, filled in from `results/ft_preds.jsonl`.
+Per-field accuracy is in `results/*_metrics.json`. On the challenge set, fine-tuning raises role_category accuracy
+from 0.40 to 0.87 and salary_lpa_max from 0.50 to 0.67.
+
+**How to read this.**
+- **The 100% on the test set is not a real-world score.** The test rows come from the same templates as training,
+  and the loss curve (`results/loss_curve.png`) falls to about 0 within roughly 100 steps: the model learned the
+  templates exactly.
+- **The challenge set is the honest measure.** I wrote 30 posts by hand (`make_challenge.py`,
+  `data/challenge.jsonl`) using phrasing the generator never produces: monthly pay, "lakhs CTC", rupee amounts,
+  number words, city aliases and job titles not seen in training. Fine-tuning still helps a lot there (exact match
+  13% → 50%), but half the posts have at least one error.
+- **Base model errors.** It puts roles in the wrong category (often "product"), fills in made-up values for missing fields ("city", "India", salary 10000) and
+  guesses "remote" when no work mode is given.
+
+## 5 examples where the fine-tuned model was wrong (challenge set)
+| id | Post (excerpt) | Gold | Predicted | Why |
+|---|---|---|---|---|
+| ch001 | "Hiring a **Recruiter** … Salary **Rs 25,000 - 35,000 per month**" | finance_hr, salary 4.2 | software_engineering, 35 | "Recruiter" never appears in training (only "Talent Acquisition Specialist"), and "tech hiring team / engineers" pulls it toward software. Every training salary is in LPA, so the model copies the top number and never converts monthly pay (35,000 × 12 = 4.2 L). |
+| ch003 | "**Senior Site Reliability Engineer** … uptime … **Rs 40,00,000 to Rs 55,00,000 per annum**" | software_engineering, 55 | operations, 5500000 | It copied the rupee amount instead of converting it to lakhs (55,00,000 = 55 L), because training never shows rupee figures. "Uptime / on-call / infrastructure" sounds like operations, and "SRE" is not among the training titles. |
+| ch013 | "UX Researcher … **Rs 1.5 lakh per month**" | salary 18 | 1.5 | It treats "lakh" as already per year. Per-month and per-year phrases look almost the same, and the model never learned to multiply by 12. |
+| ch025 | "Key Account Manager … **Kam se kam teen saal** ka experience … 9-13 LPA. **Crunchy Desi Pvt Ltd.**" | company "Crunchy Desi Pvt Ltd", exp 3 | company = the Hinglish experience sentence, exp 9 | Training posts always name the company in the first sentence ("X is hiring"), so a company placed at the end is missed and a nearby sentence is copied instead. "teen" (three) is a number word that never appears in training, so it took 9 from "9-13 LPA". |
+| ch018 | "**Brand Manager** … media budget of Rs 30 crore … CTC no bar" | marketing | finance_hr | Money words (budget, crore, CTC) push it toward finance. "Brand Manager" is in the training titles, but always next to campaign and social-media duties, not budgets. |
+
+Other errors follow the same three patterns:
+- **Salary units** (9 of the 15 wrong rows): monthly pay read as yearly, rupee figures not converted.
+- **Places named differently from training:** Bhiwandi "near Mumbai" was predicted as Mumbai, and "Delhi NCR" kept
+  its "NCR".
+- **Hard-to-label posts:** "Fixed 16 LPA + 8 LPA variable" (I labelled 24 and the model said 16), and a "remote-first"
+  post that mentions Bengaluru office meetups.
+
+A few of these gold labels are debatable, which is a limitation of the challenge set itself.
+
+**What would fix them:** add paraphrased posts (written by an LLM, with labels checked by hand) that use monthly
+and rupee salary formats and give the converted value. Also vary where the company name appears, add number words
+in Hindi and English, and add more job titles for each category. The cheapest fix for units is to have the model
+output the raw salary amount and unit, and convert in code.
 
 ## Key choices
 - **Qwen3-0.6B with LoRA, not QLoRA.** The model fits easily on a T4 in fp16, so 4-bit quantisation would only
