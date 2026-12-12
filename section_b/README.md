@@ -5,7 +5,7 @@ location, min_experience_years, salary_lpa_max`, using `null` for anything not s
 
 - **Base model:** `Qwen/Qwen3-0.6B`, trained with LoRA (r=16, alpha=32, dropout 0.05) on
   q/k/v/o/gate/up/down, 2 epochs, fp16, on a free Colab T4.
-- **Fine-tuned adapter:** <https://huggingface.co/HF_USERNAME/qwen3-0.6b-jobpost-json-lora> (TODO: link)
+- **Fine-tuned adapter:** <https://huggingface.co/Theharshvardhan/qwen3-0.6b-jobpost-json-lora> (LoRA adapter; `predict.py` loads it straight from the Hub)
 
 ## Files
 | File | What |
@@ -56,7 +56,7 @@ python train.py   --model Qwen/Qwen3-0.6B --data data --out outputs/lora --epoch
 python predict.py --model-dir outputs/lora    --input data/test.jsonl --output results/ft_preds.jsonl   --gold-metrics results/ft_metrics.json
 # the same two predict commands with --input data/challenge.jsonl give results/*_challenge*.json(l)
 # straight from Hugging Face (the adapter is loaded and merged on top of the base model automatically):
-python predict.py --model-dir HF_USERNAME/qwen3-0.6b-jobpost-json-lora --input data/test.jsonl --output results/hub_preds.jsonl --gold-metrics results/hub_metrics.json
+python predict.py --model-dir Theharshvardhan/qwen3-0.6b-jobpost-json-lora --input data/test.jsonl --output results/hub_preds.jsonl --gold-metrics results/hub_metrics.json
 ```
 Metrics (`common.score`):
 - **Valid JSON:** share of outputs containing a JSON object that parses.
