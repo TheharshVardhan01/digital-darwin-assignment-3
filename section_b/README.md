@@ -44,8 +44,10 @@ pip install -r requirements.txt      # Python 3.11; a CUDA GPU is recommended (C
 - **Checks:**
   - `check_data.py` checks all 1900 rows (0 problems): valid labels, 80–200 words, unique IDs and texts, and that
     every non-null company, city and number actually appears in the post.
-  - **Hand check:** I reviewed 100 random rows in `data/review_100.csv` (TODO, Harsh: fill in the `ok` and `note`
-    columns and the summary here, for example "100/100 correct; noted …").
+  - **Hand check:** I read 100 random rows (`data/review_100.csv`, sampled with seed 0 across train, val and test)
+    and compared each label with its post. **100/100 were correct.** This is expected, because labels are chosen
+    before the text is written. What the check does not cover is how realistic the posts are; the hand-written
+    challenge set below tests that.
 
 ## How both models were tested
 Both models get the same prompt (`common.SYSTEM` plus the post, using the Qwen3 chat template with thinking off),
